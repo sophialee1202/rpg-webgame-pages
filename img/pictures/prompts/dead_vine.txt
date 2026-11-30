@@ -1,0 +1,7 @@
+Use case: background-extraction
+Asset type: RPG Maker picture prop, transparent PNG
+Primary request: Create a clean cutout of the thin, dry, leafless twisting branches visible in the reference photos, suitable as a withered vine / 枯藤 prop for the first scene of 《天淨沙·秋思》. Use the images as visual references for real branch texture and shape; do not include the surrounding tree canopy.
+Input images: Images 1–3 are outdoor reference photos containing bare branches; use them to guide the natural branching, bark texture, and scale.
+Composition/framing: One centered, clearly readable branching vine cluster, full silhouette visible, with enough transparent margin for placement in an RPG scene.
+Constraints: Preserve a natural irregular silhouette and realistic dry brown-gray woody texture. Remove all sky, buildings, foliage, people, pavement, text, and watermarks. Keep genuine transparency around and between the branches. No pot, ground, support, labels, or extra objects.
+Avoid: A leafy living plant, a full tree, a bundle of cut sticks, a background scene, a checkerboard preview, text, or watermark.

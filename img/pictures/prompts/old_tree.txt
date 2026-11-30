@@ -1,0 +1,7 @@
+Use case: background-extraction
+Asset type: RPG Maker picture prop, transparent PNG
+Primary request: Isolate one mature evergreen tree as a reusable old-tree / 老樹 prop for the first scene of 《天淨沙·秋思》. Treat all four input photos as reference views of the mature trees; retain the recognizable trunk, branches, and crown shape shown in them.
+Input images: Images 1–4 are photographs of mature evergreen trees; use them as references for the tree's real bark, branching, and foliage.
+Composition/framing: One complete tree centered as a single prop, with the visible crown and trunk kept within frame and enough transparent margin for RPG placement.
+Constraints: Remove all buildings, sky, cars, people, signs, pavement, and other landscaping. Keep genuine transparency around and between the branches and foliage. Preserve realistic tree proportions and natural colors; do not add roots or parts absent from the references.
+Avoid: Multiple trees, a forest, a new background, a planter, artificial cartoon styling, text, logos, or watermark.
